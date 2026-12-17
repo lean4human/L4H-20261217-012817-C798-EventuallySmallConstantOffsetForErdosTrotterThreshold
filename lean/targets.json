@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012817-C798-EventuallySmallConstantOffsetForErdosTrotterThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "84faa1cadfac81f0f39b0272c830b0b7ea6a8917f0bf3624ee40277a6365c05e",
+      "source": {
+        "revision": "d09b229c7bce813c17e0800aaf6f69fe8044c409",
+        "path": "README.md",
+        "sha256": "a85ffcee1eb6c09adc5e3705c8406071ea9939943904b01f931967a1c2d21f0f",
+        "authors": [
+          "Quanyu Tang"
+        ],
+        "locator": "Erdős Problems discussion #776, Quanyu Tang, 17 April 2026, post 5560.",
+        "prior_credit": "Quanyu Tang posed the question after finite experiments. The later uniform theorem in the proof package coordinated by M. Thiim gives offset five for all multiplicities from eleven onward, which yields a negative answer."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a fixed $C\\in\\{2,3,4\\}$ and an integer $R\\ge 4$ such that $n_0(r)=2r+C$ for every integer $r\\ge R$?",
+          "title": "Eventual fixed offset of two, three or four in the Erdős–Trotter antichain threshold",
+          "value": "This fixes the candidate offsets and asks whether one of them governs the entire tail."
+        },
+        "zh": {
+          "statement": "是否存在固定的 $C\\in\\{2,3,4\\}$ 和整数 $R\\ge 4$，使得每个整数 $r\\ge R$ 都满足 $n_0(r)=2r+C$？",
+          "title": "Erdős–Trotter 反链阈值的最终固定偏移量是否为二、三或四",
+          "value": "此问给出三个候选偏移量，并询问是否有一个适用于所有充分大的重数。"
+        }
+      }
+    }
+  }
 }
